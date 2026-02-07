@@ -1,0 +1,7 @@
+{
+  "name": "Copy of The Emperor's Soul - Khalid Rind Profile1",
+  "description": "A high-end talking profile website for Emperor Khalid Rind, featuring the AI AIR Team, multiple visual themes, and real-time voice interaction via Gemini Live API.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
